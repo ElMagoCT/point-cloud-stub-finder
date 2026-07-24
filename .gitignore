@@ -1,0 +1,38 @@
+# Point Cloud Stub Finder - .gitignore
+
+# Python virtual environment (huge - recreate from requirements.txt)
+.venv/
+venv/
+env/
+
+# PyInstaller build output (regenerable; dist alone is ~1 GB)
+build/
+build_new/
+dist/
+dist_new/
+*.manifest
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Machine-specific saved settings (written at runtime)
+*config.json
+.studfinder_config.json
+.stubfinder_config.json
+
+# Local backups / earlier experiments
+*.backup.py
+*.backup.*.py
+stump_finder_app.py
+pipe_detector_app.py
+
+# Crash logs
+*.crash.log
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
